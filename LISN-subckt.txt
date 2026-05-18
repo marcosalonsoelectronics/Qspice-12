@@ -1,0 +1,27 @@
+
+
+
+.subckt lisn Li Ni Lo No G DM CM TL TN
+CL Li N01 Cf
+RL N01 G 5
+RN G N02 5
+CN N02 Ni Cf
+C4 Lo SL 250n
+C5 SN No 250n
+R7 G SN 1K
+R8 SL G 1K
+R9 SL G 50
+R10 G SN 50
+BDM DM 0 V=(V(SL,G)-V(SN,G))*1e6/2
+BCM CM 0 V=(V(SL,G)+V(SN,G))*1e6/2
+BSL TL 0 V=V(SL,G)*1e6
+BSN TN 0 V=V(SN,G)*1e6
+LL Li Lo Lf
+LN Ni No Lf
+.ends lisn
+
+
+
+
+
+

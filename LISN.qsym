@@ -1,0 +1,19 @@
+ÿØÿÛ«symbol LISN
+  «type: X»
+  «description: LISN»
+  «library file: |.subckt lisn Li Ni Lo No G DM CM TL TN\nCL Li N01 Cf\nRL N01 G 5\nRN G N02 5\nCN N02 Ni Cf\nC4 Lo SL 250n\nC5 SN No 250n\nR7 G SN 1K\nR8 SL G 1K\nR9 SL G 50\nR10 G SN 50\nBDM DM 0 V=(V(SL,G)-V(SN,G))*1e6/2\nBCM CM 0 V=(V(SL,G)+V(SN,G))*1e6/2\nBSL TL 0 V=V(SL,G)*1e6\nBSN TN 0 V=V(SN,G)*1e6\nLL Li Lo Lf\nLN Ni No Lf\n.ends lisn»
+  «shorted pins: false»
+  «rect (-800,-800) (800,800) 0 0 0 0xff0000 0x4000000 -1 0 -1»
+  «text (-700,933) 1 15 0 0x1000000 -1 -1 "X1"»
+  «text (0,17) 1.36 15 0 0x1000000 -1 -1 "LISN"»
+  «text (350,950) 1 0 0 0x0 -1 -1 "Lf=5u Cf=1u"»
+  «pin (-800,500) (20,0) 1 7 0 0x0 -1 "Li"»
+  «pin (-800,-500) (20,0) 1 7 0 0x0 -1 "Ni"»
+  «pin (800,500) (-70,10) 1 11 0 0x0 -1 "Lo"»
+  «pin (800,-500) (-60,10) 1 11 0 0x0 -1 "No"»
+  «pin (800,0) (-70,0) 1 11 0 0x0 -1 "G"»
+  «pin (-200,-800) (90,110) 1 11 0 0x0 -1 "DM"»
+  «pin (-500,-800) (110,110) 1 11 0 0x0 -1 "CM"»
+  «pin (500,-800) (90,100) 1 11 0 0x0 -1 "TL"»
+  «pin (200,-800) (80,100) 1 11 0 0x0 -1 "TN"»
+»
